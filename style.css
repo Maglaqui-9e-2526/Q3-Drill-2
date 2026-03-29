@@ -1,0 +1,20 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    background-color: #ffffff; 
+    padding: 20px;
+    border: 2px solid #000; 
+    border-radius: 10px;
+    width: 300px;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+}
+
+.btn {
+    background-color: lightpink;
+}
